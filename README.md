@@ -18,19 +18,20 @@ Our mission is to make programming feel approachable, fun, and future-proof — 
 <h3 align="left">Let's connect</h3>
 
 <p align="left">
-  <a href="https://instagram.com/codegainers" target="_blank" rel="noopener noreferrer">
-    <img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" height="32" width="32" />
+  <a href="https://instagram.com/codegainers" target="_blank">
+    <img src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/svgs/brands/instagram.svg" width="32" height="32" alt="Instagram"/>
   </a>&nbsp;&nbsp;
 
-  <a href="https://www.youtube.com/@code.gainers" target="_blank" rel="noopener noreferrer">
-    <img src="https://cdn.simpleicons.org/youtube/FF0033" alt="YouTube" height="32" width="32" />
+  <a href="https://www.youtube.com/@code.gainers" target="_blank">
+    <img src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/svgs/brands/youtube.svg" width="32" height="32" alt="YouTube"/>
   </a>&nbsp;&nbsp;
 
-  <a href="https://x.com/raffaelcodes" target="_blank" rel="noopener noreferrer">
-    <img src="https://cdn.simpleicons.org/x/FFFFFF" alt="X" height="32" width="32" />
+  <a href="https://x.com/raffaelcodes" target="_blank">
+    <img src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/svgs/brands/x-twitter.svg" width="32" height="32" alt="X"/>
   </a>&nbsp;&nbsp;
 
-  <a href="https://www.threads.com/@raffaelcodes" target="_blank" rel="noopener noreferrer">
-    <img src="https://cdn.simpleicons.org/threads/FFFFFF" alt="Threads" height="32" width="32" />
+  <a href="https://www.threads.com/@raffaelcodes" target="_blank">
+    <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/svgs/brands/threads.svg" width="32" height="32" alt="Threads"/>
   </a>
 </p>
+
