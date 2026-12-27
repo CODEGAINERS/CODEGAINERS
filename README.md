@@ -15,23 +15,23 @@ Our mission is to make programming feel approachable, fun, and future-proof — 
 ![Resend](https://img.shields.io/badge/resend-%23000000.svg?style=for-the-badge&logo=resend&logoColor=white)
 
 
-<h3 align="left">Let's connect</h3>
 
+
+<h3 align="left">Get in touch:</h3>
 <p align="left">
   <a href="https://instagram.com/codegainers" target="_blank">
-    <img src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/svgs/brands/instagram.svg" width="32" height="32" alt="Instagram"/>
-  </a>&nbsp;&nbsp;
+    <img src="https://cdn.simpleicons.org/instagram" alt="Instagram" height="30" width="40" />
+  </a>
 
   <a href="https://www.youtube.com/@code.gainers" target="_blank">
-    <img src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/svgs/brands/youtube.svg" width="32" height="32" alt="YouTube"/>
-  </a>&nbsp;&nbsp;
+    <img src="https://cdn.simpleicons.org/youtube" alt="YouTube" height="30" width="40" />
+  </a>
 
   <a href="https://x.com/raffaelcodes" target="_blank">
-    <img src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/svgs/brands/x-twitter.svg" width="32" height="32" alt="X"/>
-  </a>&nbsp;&nbsp;
+    <img src="https://cdn.simpleicons.org/x" alt="X" height="30" width="40" />
+  </a>
 
   <a href="https://www.threads.com/@raffaelcodes" target="_blank">
-    <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/svgs/brands/threads.svg" width="32" height="32" alt="Threads"/>
+    <img src="https://cdn.simpleicons.org/threads" alt="Threads" height="30" width="40" />
   </a>
 </p>
-
