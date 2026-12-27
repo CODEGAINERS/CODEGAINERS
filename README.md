@@ -16,7 +16,7 @@ Our mission is to make programming feel approachable, fun, and future-proof — 
 
 
 
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">Get in touch:</h3>
 <p align="left">
   <a href="https://instagram.com/codegainers" target="_blank">
     <img src="https://cdn.simpleicons.org/instagram" alt="Instagram" height="30" width="40" />
