@@ -15,24 +15,22 @@ Our mission is to make programming feel approachable, fun, and future-proof — 
 ![Resend](https://img.shields.io/badge/resend-%23000000.svg?style=for-the-badge&logo=resend&logoColor=white)
 
 
+<h3 align="left">Let's connect</h3>
 
-<h3 align="left">Get in touch:</h3>
 <p align="left">
-  <a href="https://instagram.com/codegainers" target="_blank">
-    <img src="https://cdn.simpleicons.org/instagram" alt="Instagram" height="30" width="40" />
-  </a>
+  <a href="https://instagram.com/codegainers" target="_blank" rel="noopener noreferrer">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" height="32" width="32" />
+  </a>&nbsp;&nbsp;
 
-  <a href="https://www.youtube.com/@code.gainers" target="_blank">
-    <img src="https://cdn.simpleicons.org/youtube" alt="YouTube" height="30" width="40" />
-  </a>
+  <a href="https://www.youtube.com/@code.gainers" target="_blank" rel="noopener noreferrer">
+    <img src="https://cdn.simpleicons.org/youtube/FF0033" alt="YouTube" height="32" width="32" />
+  </a>&nbsp;&nbsp;
 
-  <a href="https://x.com/raffaelcodes" target="_blank">
-    <img src="https://cdn.simpleicons.org/x" alt="X" height="30" width="40" />
-  </a>
+  <a href="https://x.com/raffaelcodes" target="_blank" rel="noopener noreferrer">
+    <img src="https://cdn.simpleicons.org/x/FFFFFF" alt="X" height="32" width="32" />
+  </a>&nbsp;&nbsp;
 
-  <a href="https://www.threads.com/@raffaelcodes" target="_blank">
-    <img src="https://cdn.simpleicons.org/threads" alt="Threads" height="30" width="40" />
+  <a href="https://www.threads.com/@raffaelcodes" target="_blank" rel="noopener noreferrer">
+    <img src="https://cdn.simpleicons.org/threads/FFFFFF" alt="Threads" height="32" width="32" />
   </a>
 </p>
-
-
